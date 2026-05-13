@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#E2D0EB"
+    android:padding="24dp">
+
+    <ImageView
+        android:id="@+id/logo"
+        android:layout_width="180dp"
+        android:layout_height="180dp"
+        android:src="@drawable/logo"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="40dp"/>
+
+    <EditText
+        android:id="@+id/signupUsername"
+        android:layout_width="0dp"
+        android:layout_height="60dp"
+        android:hint="User Name"
+        android:textColorHint="#FFFFFF"
+        android:textColor="#FFFFFF"
+        android:gravity="center"
+        android:background="@drawable/edittext_bg"
+        app:layout_constraintTop_toBottomOf="@id/logo"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginStart="20dp"
+        android:layout_marginEnd="20dp"
+        android:layout_marginTop="40dp"/>
+
+    <EditText
+        android:id="@+id/signupPassword"
+        android:layout_width="0dp"
+        android:layout_height="60dp"
+        android:hint="Password"
+        android:inputType="textPassword"
+        android:textColorHint="#FFFFFF"
+        android:textColor="#FFFFFF"
+        android:gravity="center"
+        android:background="@drawable/edittext_bg"
+        app:layout_constraintTop_toBottomOf="@id/signupUsername"
+        app:layout_constraintStart_toStartOf="@id/signupUsername"
+        app:layout_constraintEnd_toEndOf="@id/signupUsername"
+        android:layout_marginTop="25dp"/>
+
+    <EditText
+        android:id="@+id/signupConfirmPassword"
+        android:layout_width="0dp"
+        android:layout_height="60dp"
+        android:hint="Confirm Password"
+        android:inputType="textPassword"
+        android:textColorHint="#FFFFFF"
+        android:textColor="#FFFFFF"
+        android:gravity="center"
+        android:background="@drawable/edittext_bg"
+        app:layout_constraintTop_toBottomOf="@id/signupPassword"
+        app:layout_constraintStart_toStartOf="@id/signupPassword"
+        app:layout_constraintEnd_toEndOf="@id/signupPassword"
+        android:layout_marginTop="25dp"/>
+
+    <EditText
+        android:id="@+id/signupEmail"
+        android:layout_width="0dp"
+        android:layout_height="60dp"
+        android:hint="Email"
+        android:textColorHint="#FFFFFF"
+        android:textColor="#FFFFFF"
+        android:gravity="center"
+        android:background="@drawable/edittext_bg"
+        app:layout_constraintTop_toBottomOf="@id/signupConfirmPassword"
+        app:layout_constraintStart_toStartOf="@id/signupConfirmPassword"
+        app:layout_constraintEnd_toEndOf="@id/signupConfirmPassword"
+        android:layout_marginTop="25dp"/>
+
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/signupBtn"
+        android:layout_width="0dp"
+        android:layout_height="70dp"
+        android:text="Register"
+        android:textAllCaps="false"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:textColor="#FFFFFF"
+        android:background="@drawable/button_bg"
+        app:layout_constraintTop_toBottomOf="@id/signupEmail"
+        app:layout_constraintStart_toStartOf="@id/signupEmail"
+        app:layout_constraintEnd_toEndOf="@id/signupEmail"
+        android:layout_marginTop="40dp"/>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

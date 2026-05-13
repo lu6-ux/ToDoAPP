@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:padding="30dp"
+    android:background="#E6D1ED"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- USER INFO TITLE -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="User Info"
+        android:textColor="#000000"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginTop="40dp"/>
+
+    <!-- USERNAME -->
+    <TextView
+        android:id="@+id/userNameText"
+        android:text="User Name : User Name Here"
+        android:textSize="16sp"
+        android:layout_marginTop="30dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"/>
+
+    <!-- EMAIL -->
+    <TextView
+        android:id="@+id/userEmailText"
+        android:text="Email : Sample@gmail.com"
+        android:textSize="16sp"
+        android:layout_marginTop="10dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"/>
+
+    <!-- EDIT INFO BUTTON -->
+    <Button
+        android:id="@+id/editInfoBtn"
+        android:text="Edit Info"
+        android:textColor="#FFFFFF"
+        android:layout_marginTop="40dp"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:backgroundTint="#2B2B2B"/>
+
+    <!-- SIGN OUT BUTTON -->
+    <Button
+        android:id="@+id/logoutBtn"
+        android:text="Sign Out"
+        android:textColor="#FFFFFF"
+        android:layout_marginTop="20dp"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:backgroundTint="#2B2B2B"/>
+
+</LinearLayout>
